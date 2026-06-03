@@ -1,0 +1,23 @@
+.box {
+    padding: 0px;
+    display: inline;
+}
+
+.box {
+    border: 5px solid black;
+}
+
+.box {
+    margin: 0px;
+}
+.world{
+    color: red;
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+
+}
+
