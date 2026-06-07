@@ -1,0 +1,1 @@
+So in day 6 I learn about flex , media queries , image compression and expansion and changes according to sizes
